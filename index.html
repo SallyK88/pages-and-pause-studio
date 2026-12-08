@@ -1,0 +1,345 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pages & Pause Studio</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <style>
+        
+.welcome-section {
+    text-align: center;
+}
+
+button {
+    background-color: #525c6b;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #b8c0de;
+}
+
+#welcomeMessage {
+    color: #525d6b;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* 1. Overall website styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body { body {
+    font-family: 'Lato', sans-serif;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+}
+    margin: 0;
+    background-color: #f7f5ef;
+    font-family: Arial, sans-serif;
+    color: #12385b;
+    line-height: 1.7;
+}
+
+
+/* 2. Header styling */
+
+header {
+    background-color: #c9e3ef;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #060a36;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+    color: #061a47;
+}
+
+
+/* 3. Main content */
+
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: #d5ecef;
+    padding: 35px;
+    margin-bottom: 25px;
+    border-radius: 14px;
+    text-align: left;
+}
+
+
+/* 4. Headings */
+
+h2 {
+    color: #064660;
+    font-size: 25px;
+    margin-top: 0;
+}
+
+
+/* 5. Product list */
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    padding: 5px 0;
+}
+
+
+<section class="welcome-section">
+    <h2>A Little Welcome</h2>
+
+    <p>Discover a little inspiration for your day.</p>
+
+    <button id="welcomeButton">
+        Click to Say Hello
+    </button>
+
+    <p id="welcomeMessage"></p>
+</section>
+
+/* 6. Contact link */
+
+a {
+    display: inline-block;
+    background-color: #0e1966;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+/* Hover effect */
+
+a:hover {
+    background-color: #043f55;
+}
+
+
+/* 7. Footer */
+
+footer {
+    background-color: #d3ecec;
+    text-align: center;
+    padding: 25px;
+    color: #0e0b4e;
+    font-size: 14px;
+}
+
+/* Product section */
+
+.products-section {
+    text-align: center;
+}
+
+.products-section > p {
+    margin-bottom: 30px;
+}
+
+/* Product grid */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+
+/* Individual product cards */
+
+.product-card {
+    background-color: #f7f5ef;
+    padding: 25px;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.product-card h3 {
+    color: #64758d;
+    font-size: 20px;
+}
+
+.product-card p {
+    font-size: 15px;
+}
+
+/* Mobile responsive layout */
+
+@media (max-width: 600px) {
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    section {
+        padding: 22px;
+    }
+
+}
+
+.catalogue-section {
+    text-align: center;
+}
+
+#productList {
+    margin-top: 30px;
+}
+
+.dynamic-card {
+    background-color: #f7f5ef;
+    padding: 25px;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.dynamic-card h3 {
+    color: #525b71;
+}
+
+.dynamic-card p {
+    color: #555;
+}
+
+.dynamic-card .price {
+    font-weight: bold;
+    color: #415362;
+}
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Pages & Pause Studio</h1>
+        <p>A quiet space for thoughtful digital creations</p>
+    </header>
+
+    <main>
+
+<section class="catalogue-section">
+
+    <h2>Our Digital Collection</h2>
+
+    <p>Explore thoughtfully created digital products.</p>
+
+    <div id="productList" class="product-grid"></div>
+
+</section>
+
+        <section>
+            <h2>Welcome to My Creative Space</h2>
+            <p>
+                Discover thoughtfully designed journals,
+                creative resources and digital products
+                made to inspire your everyday life.
+            </p>
+        </section>
+
+        <section>
+            
+<section class="products-section">
+
+    <h2>Explore My Products</h2>
+
+    <p>Thoughtfully created resources for your everyday life.</p>
+
+    <div class="product-grid">
+
+        <div class="product-card">
+            <h3>Digital Journals</h3>
+            <p>Beautiful spaces to capture your thoughts and memories.</p>
+            <a href="#">Explore Journals</a>
+        </div>
+
+        <div class="product-card">
+            <h3>Printable Planners</h3>
+            <p>Organise your days with simple and practical planners.</p>
+            <a href="#">Explore Planners</a>
+        </div>
+
+        <div class="product-card">
+            <h3>Creative Workbooks</h3>
+            <p>Thoughtful resources to inspire personal growth.</p>
+            <a href="#">Explore Workbooks</a>
+        </div>
+
+    </div>
+
+</section>
+
+        </section>
+
+        <section>
+            <h2>Get in Touch</h2>
+            <p>Have a question? I'd love to hear from you.</p>
+            <a href="mailto:hello@example.com">Contact Me</a>
+        </section>
+
+        <section>
+            <h2>About Pages & Pause Studio</h2>
+            <p>Pages & Pause Studio was created to support reflection, 
+                gentle growth, and intentional pauses in everyday life.
+             Through thoughtfully designed digital journals and tools, 
+             this space invites slowing down, writing, and honoring 
+             personal seasons.
+            </p>
+        </section>
+<section class="welcome-section">
+    <h2>A Little Welcome</h2>
+
+    <p>Discover a little inspiration for your day.</p>
+
+    <button id="welcomeButton">
+        Click to Say Hello
+    </button>
+
+    <p id="welcomeMessage"></p>
+</section>
+    </main>
+
+    <footer>
+        <p>© 2026 Pages & Pause Studio</p>
+    </footer>
+    </html>
+<section>
+    <h2>About Our Studio</h2>
+
+    <button id="aboutButton">Read More</button>
+
+    <p id="aboutText" hidden>
+        Pages & Pause Studio creates thoughtful digital journals,
+        planners and workbooks to inspire creativity and organisation.
+    </p>
+</section>
+
+<script src="script.js"></script>
+</body>

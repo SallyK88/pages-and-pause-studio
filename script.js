@@ -1,0 +1,72 @@
+
+// WELCOME BUTTON
+const welcomeButton = document.getElementById("welcomeButton");
+const welcomeMessage = document.getElementById("welcomeMessage");
+
+welcomeButton.addEventListener("click", function() {
+    welcomeMessage.textContent =
+        "Welcome to Pages & Pause Studio! Thank you for visiting.";
+});
+
+
+// READ MORE BUTTON
+const aboutButton = document.getElementById("aboutButton");
+const aboutText = document.getElementById("aboutText");
+aboutButton.addEventListener("click", function() {
+    if (aboutText.hidden) {
+        aboutText.hidden = false;
+        aboutButton.textContent = "Read Less";
+    } else {
+        aboutText.hidden = true;
+        aboutButton.textContent = "Read More";
+    }
+});
+
+
+// PRODUCT DATA
+const products = [
+    {
+        name: "Nine Months of You",
+        price: 9,
+        category: "Journal"
+    },
+    {
+        name: "Ramadan Planner",
+        price: 7,
+        category: "Planner"
+    },
+    {
+        name: "Creative Workbook",
+        price: 15,
+        category: "Workbook"
+    }
+];
+
+
+// DISPLAY PRODUCT CARDS
+function displayProducts() {
+    const productList = document.getElementById("productList");
+
+    products.forEach(function(product) {
+        const card = document.createElement("div");
+        card.className = "dynamic-card";
+
+        const heading = document.createElement("h3");
+        heading.textContent = product.name;
+
+        const category = document.createElement("p");
+        category.textContent = product.category;
+
+        const price = document.createElement("p");
+        price.className = "price";
+        price.textContent = "$" + product.price;
+
+        card.appendChild(heading);
+        card.appendChild(category);
+        card.appendChild(price);
+
+        productList.appendChild(card);
+    });
+}
+
+displayProducts();
