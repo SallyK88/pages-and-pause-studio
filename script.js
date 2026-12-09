@@ -34,7 +34,7 @@ const products = [
     },
     {
         name: "Ramadan Planner",
-        price: 714.99,
+        price: 14.99,
         category: "Planner",
         image: "images/g.jpg"
     },

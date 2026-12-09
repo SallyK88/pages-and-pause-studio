@@ -283,6 +283,53 @@ header p {
 .product-button:hover {
     background-color: #6f5b4a;
 }
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #f2ebe2;
+}
+
+.hero h2 {
+    font-size: 36px;
+    color: #6f5b4a;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    color: #766b60;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.shop-button {
+    display: inline-block;
+    background-color: #8b7765;
+    color: white;
+    text-decoration: none;
+    padding: 14px 32px;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.shop-button:hover {
+    background-color: #6f5b4a;
+}
+@media (max-width: 600px) {
+    .hero {
+        padding: 55px 20px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+}
     </style>
 </head>
 
@@ -293,12 +340,22 @@ header p {
 <img src="images/logo.jpg" alt="Pages & Pause Studio Logo" class="logo">
     <p>A quiet space for thoughtful digital creations</p>
 </header>
+<section class="hero">
+    <h2>A Little Space for Creativity</h2>
+
+    <p>
+        Thoughtfully created journals, planners and workbooks
+        to bring more meaning, organisation and inspiration
+        into everyday life.
+    </p>
+
+    <a href="#products" class="shop-button">Explore Our Collection</a>
+</section>
 
 
     <main>
 
-<section class="catalogue-section">
-
+<section class="catalogue-section" id="products">
     <h2>Our Digital Collection</h2>
 
     <p>Explore thoughtfully created digital products.</p>
