@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details | Pages & Pause Studio</title>
+    <style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #faf7f2;
+        color: #51483f;
+    }
+
+    header {
+        text-align: center;
+        padding: 30px 20px;
+        background-color: #f7f2eb;
+    }
+
+    .product-details {
+    max-width: 850px;
+    margin: 60px auto;
+    padding: 45px 30px;
+    text-align: center;
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+    #productImage {
+        width: 220px;
+        max-width: 100%;
+        height: 280px;
+        object-fit: contain;
+    }
+
+    #productName {
+    margin-top: 25px;
+    font-size: 30px;
+    color: #6f5b4a;
+}
+#productCategory {
+    color: #9a8878;
+    font-size: 15px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-top: 10px;
+}
+    #productPrice {
+        font-weight: bold;
+        font-size: 20px;
+    }
+#productDescription {
+    max-width: 600px;
+    margin: 20px auto 30px;
+    color: #766b60;
+    font-size: 16px;
+    line-height: 1.8;
+}
+   #backButton {
+    background-color: #8b7765;
+    color: white;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background-color 0.3s ease;
+}
+
+#backButton:hover {
+    background-color: #6f5b4a;
+}
+@media (max-width: 600px) {
+    .product-details {
+        margin: 25px 15px;
+        padding: 30px 20px;
+    }
+
+    #productName {
+        font-size: 24px;
+    }
+
+    #productImage {
+        width: 180px;
+        height: 240px;
+    }
+}
+#buyButton {
+    display: inline-block;
+    background-color: #8b7765;
+    color: white;
+    text-decoration: none;
+    padding: 13px 32px;
+    border-radius: 8px;
+    font-size: 16px;
+    margin: 15px 10px;
+    transition: background-color 0.3s ease;
+}
+
+#buyButton:hover {
+    background-color: #6f5b4a;
+}
+</style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Pages & Pause Studio</h1>
+        <p>A quiet space for thoughtful digital creations</p>
+    </header>
+
+    <main>
+        <section class="product-details">
+
+            <img id="productImage" src="" alt="Product Cover">
+
+            <h2 id="productName">Product Name</h2>
+
+            <p id="productCategory">Product Category</p>
+
+            <p id="productPrice">Product Price</p>
+
+            <p id="productDescription">Product Description</p>
+            <a id="buyButton" href="#" target="_blank">
+    Buy Now
+</a>
+
+            <button id="backButton">Back to Products</button>
+
+        </section>
+    </main>
+
+<script src="product.js"></script>
+</body>
+</html>

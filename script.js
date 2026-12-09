@@ -28,25 +28,25 @@ aboutButton.addEventListener("click", function() {
 const products = [
     {
         name: "Nine Months of You",
-        price: 9,
+        price: 4.99,
         category: "Journal",
         image: "images/1.jpg"
     },
     {
         name: "Ramadan Planner",
-        price: 7,
+        price: 714.99,
         category: "Planner",
         image: "images/g.jpg"
     },
     {
         name: "Personality Test Workbook",
-        price: 15,
+        price: 7,
         category: "Workbook",
         image: "images/Why Do I Do  That_ (21 x 21 cm).jpg"
     },
     {
         name: "The First Conversation",
-        price: 0,
+        price: 14.99,
         category: "Book",
         image: "images/1TFC.jpg"
     }
@@ -67,19 +67,27 @@ image.className = "product-image";
 card.appendChild(image);
 
         const heading = document.createElement("h3");
-        heading.textContent = product.name;
+heading.textContent = product.name;
 
-        const category = document.createElement("p");
-        category.textContent = product.category;
+const category = document.createElement("p");
+category.textContent = product.category;
 
-        const price = document.createElement("p");
-        price.className = "price";
-        price.textContent = "$" + product.price;
+const price = document.createElement("p");
+price.className = "price";
+price.textContent = "$" + product.price;
 
-        card.appendChild(heading);
-        card.appendChild(category);
-        card.appendChild(price);
+const button = document.createElement("button");
+button.textContent = "View Product";
+button.className = "product-button";
+button.addEventListener("click", function() {
+    window.location.href = "product.html?name=" + encodeURIComponent(product.name);
+});
 
+card.appendChild(image);
+card.appendChild(heading);
+card.appendChild(category);
+card.appendChild(price);
+card.appendChild(button);
         productList.appendChild(card);
     });
 }
