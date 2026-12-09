@@ -23,25 +23,34 @@ aboutButton.addEventListener("click", function() {
 });
 
 
+
 // PRODUCT DATA
 const products = [
     {
         name: "Nine Months of You",
         price: 9,
-        category: "Journal"
+        category: "Journal",
+        image: "images/1.jpg"
     },
     {
         name: "Ramadan Planner",
         price: 7,
-        category: "Planner"
+        category: "Planner",
+        image: "images/g.jpg"
     },
     {
-        name: "Creative Workbook",
+        name: "Personality Test Workbook",
         price: 15,
-        category: "Workbook"
+        category: "Workbook",
+        image: "images/Why Do I Do  That_ (21 x 21 cm).jpg"
+    },
+    {
+        name: "The First Conversation",
+        price: 0,
+        category: "Book",
+        image: "images/1TFC.jpg"
     }
 ];
-
 
 // DISPLAY PRODUCT CARDS
 function displayProducts() {
@@ -50,6 +59,12 @@ function displayProducts() {
     products.forEach(function(product) {
         const card = document.createElement("div");
         card.className = "dynamic-card";
+        const image = document.createElement("img");
+image.src = product.image;
+image.alt = product.name;
+image.className = "product-image";
+
+card.appendChild(image);
 
         const heading = document.createElement("h3");
         heading.textContent = product.name;
