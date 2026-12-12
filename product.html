@@ -1,139 +1,36 @@
-
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Product Details | Pages & Pause Studio</title>
-    <style>
-    body {
-        margin: 0;
-        font-family: Arial, sans-serif;
-        background-color: #faf7f2;
-        color: #51483f;
-    }
-
-    header {
-        text-align: center;
-        padding: 30px 20px;
-        background-color: #f7f2eb;
-    }
-
-    .product-details {
-    max-width: 850px;
-    margin: 60px auto;
-    padding: 45px 30px;
-    text-align: center;
-    background-color: white;
-    border-radius: 16px;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
-}
-
-    #productImage {
-        width: 220px;
-        max-width: 100%;
-        height: 280px;
-        object-fit: contain;
-    }
-
-    #productName {
-    margin-top: 25px;
-    font-size: 30px;
-    color: #6f5b4a;
-}
-#productCategory {
-    color: #9a8878;
-    font-size: 15px;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    margin-top: 10px;
-}
-    #productPrice {
-        font-weight: bold;
-        font-size: 20px;
-    }
-#productDescription {
-    max-width: 600px;
-    margin: 20px auto 30px;
-    color: #766b60;
-    font-size: 16px;
-    line-height: 1.8;
-}
-   #backButton {
-    background-color: #8b7765;
-    color: white;
-    border: none;
-    padding: 13px 28px;
-    border-radius: 8px;
-    cursor: pointer;
-    font-size: 15px;
-    transition: background-color 0.3s ease;
-}
-
-#backButton:hover {
-    background-color: #6f5b4a;
-}
-@media (max-width: 600px) {
-    .product-details {
-        margin: 25px 15px;
-        padding: 30px 20px;
-    }
-
-    #productName {
-        font-size: 24px;
-    }
-
-    #productImage {
-        width: 180px;
-        height: 240px;
-    }
-}
-#buyButton {
-    display: inline-block;
-    background-color: #8b7765;
-    color: white;
-    text-decoration: none;
-    padding: 13px 32px;
-    border-radius: 8px;
-    font-size: 16px;
-    margin: 15px 10px;
-    transition: background-color 0.3s ease;
-}
-
-#buyButton:hover {
-    background-color: #6f5b4a;
-}
-</style>
-</head>
-
-<body>
-
-    <header>
-        <h1>Pages & Pause Studio</h1>
-        <p>A quiet space for thoughtful digital creations</p>
-    </header>
-
-    <main>
-        <section class="product-details">
-
-            <img id="productImage" src="" alt="Product Cover">
-
-            <h2 id="productName">Product Name</h2>
-
-            <p id="productCategory">Product Category</p>
-
-            <p id="productPrice">Product Price</p>
-
-            <p id="productDescription">Product Description</p>
-            <a id="buyButton" href="#" target="_blank">
-    Buy Now
-</a>
-
-            <button id="backButton">Back to Products</button>
-
-        </section>
-    </main>
-
-<script src="product.js"></script>
-</body>
-</html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product | Pages &amp; Pause Studio</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Lato,Arial,sans-serif;background:#f7f5ef;color:#51483f;line-height:1.65}
+h1,h2,h3{font-family:'Playfair Display',serif;color:#6f5b4a}
+header{text-align:center;padding:22px 16px 10px;background:#f7f2eb}.logo{width:110px;height:auto;border-radius:50%}
+header p{color:#766b60;margin:6px 0 0}
+.hero{text-align:center;padding:34px 20px 40px;background:#f2ebe2}.hero h2{font-size:32px;margin:0 0 12px}
+.hero p{max-width:600px;margin:0 auto 22px;color:#766b60}
+.btn{display:inline-block;background:#8b7765;color:#fff!important;text-decoration:none;padding:12px 28px;border-radius:8px}
+.btn:hover{background:#6f5b4a}
+main{max-width:960px;margin:28px auto;padding:0 18px}
+section{background:#fffdf9;padding:30px;border-radius:14px;margin-bottom:22px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.products{text-align:center;background:#eef4f4}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:24px}
+.card{background:#f7f5ef;padding:22px;border-radius:14px;text-align:center}
+.card img{width:100%;max-width:210px;height:260px;object-fit:contain;border-radius:8px}
+.price{font-weight:700;color:#415362;font-size:18px}
+.cat{color:#9a8878;text-transform:uppercase;letter-spacing:1px;font-size:13px}
+.social a{color:#6f5b4a;font-weight:700}
+footer{background:#efe7dc;text-align:center;padding:24px 16px;color:#6f5b4a;font-size:14px}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.hero h2{font-size:26px}section{padding:22px}.logo{width:88px}}
+.details{max-width:760px;margin:36px auto;text-align:center}.details img{width:240px;max-width:100%;height:300px;object-fit:contain}</style></head><body>
+<header><h1 style="margin:0">Pages &amp; Pause Studio</h1><p>A quiet space for thoughtful digital creations</p></header>
+<main><section class="details">
+<img id="productImage" src="" alt="Product cover">
+<h2 id="productName"></h2><p id="productCategory" class="cat"></p>
+<p id="productPrice" class="price"></p><p id="productDescription"></p>
+<p>Digital PDF, delivered instantly via Gumroad after checkout.</p>
+<p><a id="buyButton" class="btn" href="#" target="_blank" rel="noopener">Buy Now on Gumroad</a></p>
+<p><a href="index.html#products">← Back to Products</a></p>
+</section></main>
+<footer><p>© 2026 Pages &amp; Pause Studio · <a href="https://instagram.com/pagesandpausestudio">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61586649670892">Facebook</a></p></footer>
+<script src="product.js"></script></body></html>

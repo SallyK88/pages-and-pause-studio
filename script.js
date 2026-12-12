@@ -1,95 +1,12 @@
 
-// WELCOME BUTTON
-const welcomeButton = document.getElementById("welcomeButton");
-const welcomeMessage = document.getElementById("welcomeMessage");
-
-welcomeButton.addEventListener("click", function() {
-    welcomeMessage.textContent =
-        "Welcome to Pages & Pause Studio! Thank you for visiting.";
-});
-
-
-// READ MORE BUTTON
-const aboutButton = document.getElementById("aboutButton");
-const aboutText = document.getElementById("aboutText");
-aboutButton.addEventListener("click", function() {
-    if (aboutText.hidden) {
-        aboutText.hidden = false;
-        aboutButton.textContent = "Read Less";
-    } else {
-        aboutText.hidden = true;
-        aboutButton.textContent = "Read More";
-    }
-});
-
-
-
-// PRODUCT DATA
-const products = [
-    {
-        name: "Nine Months of You",
-        price: 4.99,
-        category: "Journal",
-        image: "images/1.jpg"
-    },
-    {
-        name: "Ramadan Planner",
-        price: 14.99,
-        category: "Planner",
-        image: "images/g.jpg"
-    },
-    {
-        name: "Personality Test Workbook",
-        price: 7,
-        category: "Workbook",
-        image: "images/Why Do I Do  That_ (21 x 21 cm).jpg"
-    },
-    {
-        name: "The First Conversation",
-        price: 14.99,
-        category: "Book",
-        image: "images/1TFC.jpg"
-    }
+const products=[
+{name:"Nine Months of You",price:4.99,category:"Pregnancy Journal",image:"https://public-files.gumroad.com/yxffm4dn2m9s2qc3rhcwp8tik9mz",buyLink:"https://pagespausestudio.gumroad.com/l/vqger",description:"An 82-page printable pregnancy journal with a 40-week guided layout to document your journey, memories and special moments throughout all nine months."},
+{name:"Her Ramadan",price:14.99,category:"Ramadan Planner for Women",image:"images/g.jpg",buyLink:"https://pagespausestudio.gumroad.com/l/oloayb",description:"A 30-day guided Ramadan planner and journal for women, to organise your goals, worship, routines and reflections, gently."},
+{name:"Why Do I Do That?",price:7.00,category:"Personality Quiz & Workbook",image:"https://public-files.gumroad.com/8qszmm5tk7ebbqt5wzsv1dp6t3f8",buyLink:"https://pagespausestudio.gumroad.com/l/WhyDoIDoThat",description:"A reflective personality quiz and 82-page workbook to explore your patterns, thoughts and behaviours. A gentle self-reflection tool, not a clinical test."},
+{name:"The First Conversation",price:14.99,category:"A Mother's Guide",image:"https://public-files.gumroad.com/n1lsxln8zbkr32o48s56lzstaktl",buyLink:"https://pagespausestudio.gumroad.com/l/xfupe",description:"A mother's guide for her daughter's first period and puberty, created to make an important conversation easier, calmer and more reassuring."}
 ];
 
-// DISPLAY PRODUCT CARDS
-function displayProducts() {
-    const productList = document.getElementById("productList");
-
-    products.forEach(function(product) {
-        const card = document.createElement("div");
-        card.className = "dynamic-card";
-        const image = document.createElement("img");
-image.src = product.image;
-image.alt = product.name;
-image.className = "product-image";
-
-card.appendChild(image);
-
-        const heading = document.createElement("h3");
-heading.textContent = product.name;
-
-const category = document.createElement("p");
-category.textContent = product.category;
-
-const price = document.createElement("p");
-price.className = "price";
-price.textContent = "$" + product.price;
-
-const button = document.createElement("button");
-button.textContent = "View Product";
-button.className = "product-button";
-button.addEventListener("click", function() {
-    window.location.href = "product.html?name=" + encodeURIComponent(product.name);
-});
-
-card.appendChild(image);
-card.appendChild(heading);
-card.appendChild(category);
-card.appendChild(price);
-card.appendChild(button);
-        productList.appendChild(card);
-    });
-}
-
-displayProducts();
+const list=document.getElementById("productList");
+products.forEach(p=>{const c=document.createElement("div");c.className="card";
+c.innerHTML=`<img loading="lazy" src="${p.image}" alt="${p.name} cover"><h3>${p.name}</h3><p class="cat">${p.category}</p><p>${p.description}</p><p class="price">$${p.price.toFixed(2)}</p><a class="btn" href="product.html?name=${encodeURIComponent(p.name)}">View Product</a>`;
+list.appendChild(c);});
