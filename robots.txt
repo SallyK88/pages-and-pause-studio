@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sallyk88.github.io/pages-and-pause-studio/sitemap.xml
