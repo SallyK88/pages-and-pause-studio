@@ -1,0 +1,19 @@
+{
+  "name": "My 30 Day Salah Adventure",
+  "short_name": "Salah Adventure",
+  "description": "Printable and interactive Salah tracker for Muslim kids ages 6 to 9, from Pages & Pause Studio.",
+  "lang": "en",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#e6f4f2",
+  "theme_color": "#0e3a45",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
